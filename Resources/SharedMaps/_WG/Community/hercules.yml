@@ -4,8 +4,8 @@ meta:
   engineVersion: 291.0.4
   forkId: wolfgate-mapping
   forkVersion: 20261124-142757-5bcd597-tm740-b8438d08
-  time: 12/05/2026 16:47:31
-  entityCount: 2382
+  time: 12/05/2026 16:57:03
+  entityCount: 2384
 maps: []
 grids:
 - 2
@@ -3695,16 +3695,16 @@ entities:
     - type: Transform
       parent: 2
       pos: -12.5,-20.5
+  - uid: 576
+    components:
+    - type: Transform
+      parent: 2
+      pos: -13.5,-12.5
   - uid: 588
     components:
     - type: Transform
       parent: 2
       pos: -2.5,-26.5
-  - uid: 592
-    components:
-    - type: Transform
-      parent: 2
-      pos: -13.5,-12.5
   - uid: 633
     components:
     - type: Transform
@@ -3725,11 +3725,21 @@ entities:
     - type: Transform
       parent: 2
       pos: -5.5,21.5
+  - uid: 644
+    components:
+    - type: Transform
+      parent: 2
+      pos: -12.5,-12.5
   - uid: 664
     components:
     - type: Transform
       parent: 2
       pos: -2.5,-20.5
+  - uid: 668
+    components:
+    - type: Transform
+      parent: 2
+      pos: -2.5,-17.5
   - uid: 671
     components:
     - type: Transform
@@ -3750,11 +3760,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -15.5,10.5
-  - uid: 756
-    components:
-    - type: Transform
-      parent: 2
-      pos: -12.5,-12.5
   - uid: 776
     components:
     - type: Transform
@@ -4470,31 +4475,11 @@ entities:
     - type: Transform
       parent: 2
       pos: -14.5,-3.5
-  - uid: 1378
-    components:
-    - type: Transform
-      parent: 2
-      pos: -12.5,-9.5
-  - uid: 1379
-    components:
-    - type: Transform
-      parent: 2
-      pos: -0.5,-9.5
-  - uid: 1380
-    components:
-    - type: Transform
-      parent: 2
-      pos: -0.5,-12.5
   - uid: 1383
     components:
     - type: Transform
       parent: 2
       pos: -6.5,21.5
-  - uid: 1386
-    components:
-    - type: Transform
-      parent: 2
-      pos: 0.5,-12.5
   - uid: 1396
     components:
     - type: Transform
@@ -4849,7 +4834,7 @@ entities:
     components:
     - type: Transform
       parent: 2
-      pos: 1.5,-12.5
+      pos: -12.5,-9.5
   - uid: 1522
     components:
     - type: Transform
@@ -4879,17 +4864,37 @@ entities:
     components:
     - type: Transform
       parent: 2
-      pos: 2.5,-12.5
+      pos: -0.5,-9.5
   - uid: 1576
     components:
     - type: Transform
       parent: 2
-      pos: 3.5,-12.5
+      pos: -0.5,-12.5
+  - uid: 1577
+    components:
+    - type: Transform
+      parent: 2
+      pos: 0.5,-12.5
+  - uid: 1578
+    components:
+    - type: Transform
+      parent: 2
+      pos: 1.5,-12.5
   - uid: 1579
     components:
     - type: Transform
       parent: 2
       pos: -16.5,-11.5
+  - uid: 1580
+    components:
+    - type: Transform
+      parent: 2
+      pos: 2.5,-12.5
+  - uid: 1581
+    components:
+    - type: Transform
+      parent: 2
+      pos: 3.5,-12.5
   - uid: 1582
     components:
     - type: Transform
@@ -5070,11 +5075,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -10.5,-20.5
-  - uid: 2379
-    components:
-    - type: Transform
-      parent: 2
-      pos: -2.5,-17.5
   - uid: 2380
     components:
     - type: Transform
@@ -5745,12 +5745,6 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -10.5,-19.5
-  - uid: 608
-    components:
-    - type: Transform
-      parent: 2
-      rot: -1.5707963267948966 rad
-      pos: -3.5,-19.5
   - uid: 670
     components:
     - type: Transform
@@ -5817,6 +5811,12 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -1.5,-10.5
+  - uid: 756
+    components:
+    - type: Transform
+      parent: 2
+      rot: -1.5707963267948966 rad
+      pos: -3.5,-19.5
   - uid: 757
     components:
     - type: Transform
@@ -7315,17 +7315,6 @@ entities:
       pos: -3.5,-17.5
     - type: AtmosPipeColor
       color: '#990000FF'
-  - uid: 576
-    components:
-    - type: Transform
-      parent: 2
-      rot: 4.71238898038469 rad
-      pos: -3.5,-19.5
-      anchored: False
-    - type: Physics
-      bodyType: Dynamic
-    - type: AtmosPipeColor
-      color: '#990000FF'
   - uid: 815
     components:
     - type: Transform
@@ -7356,6 +7345,14 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: -7.5,-26.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 1375
+    components:
+    - type: Transform
+      parent: 2
+      rot: 4.71238898038469 rad
+      pos: -3.5,-19.5
     - type: AtmosPipeColor
       color: '#990000FF'
   - uid: 1706
@@ -7454,14 +7451,6 @@ entities:
       pos: -9.5,-12.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
-  - uid: 668
-    components:
-    - type: Transform
-      parent: 2
-      rot: 4.71238898038469 rad
-      pos: -1.5,-17.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
   - uid: 703
     components:
     - type: Transform
@@ -7516,6 +7505,14 @@ entities:
       pos: -3.5,-17.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
+  - uid: 1378
+    components:
+    - type: Transform
+      parent: 2
+      rot: 4.71238898038469 rad
+      pos: -1.5,-17.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
   - uid: 1800
     components:
     - type: Transform
@@ -7539,6 +7536,14 @@ entities:
     - type: Transform
       parent: 2
       pos: -3.5,-18.5
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 592
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -2.5,-17.5
     - type: AtmosPipeColor
       color: '#990000FF'
   - uid: 730
@@ -7616,7 +7621,7 @@ entities:
       pos: -6.5,-26.5
     - type: AtmosPipeColor
       color: '#990000FF'
-  - uid: 1628
+  - uid: 1379
     components:
     - type: Transform
       parent: 2
@@ -8099,6 +8104,14 @@ entities:
       pos: -2.5,-20.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
+  - uid: 608
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -2.5,-17.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
   - uid: 609
     components:
     - type: Transform
@@ -8173,13 +8186,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -1.5,-14.5
-    - type: AtmosPipeColor
-      color: '#0055CCFF'
-  - uid: 644
-    components:
-    - type: Transform
-      parent: 2
-      pos: -1.5,-16.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
   - uid: 648
@@ -8454,6 +8460,13 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: -12.5,-15.5
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 1380
+    components:
+    - type: Transform
+      parent: 2
+      pos: -1.5,-16.5
     - type: AtmosPipeColor
       color: '#0055CCFF'
   - uid: 1498
@@ -13181,7 +13194,7 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: 4.5,-14.5
-  - uid: 1375
+  - uid: 1386
     components:
     - type: Transform
       parent: 2
@@ -13442,6 +13455,36 @@ entities:
     - type: Transform
       parent: 2
       pos: -7.5,13.5
+    - type: DeviceLinkSource
+      linkedPorts:
+        693:
+        - - Left
+          - Forward
+        - - Middle
+          - Off
+        - - Right
+          - Reverse
+        689:
+        - - Left
+          - Forward
+        - - Middle
+          - Off
+        - - Right
+          - Reverse
+        709:
+        - - Left
+          - Forward
+        - - Middle
+          - Off
+        - - Right
+          - Reverse
+        692:
+        - - Left
+          - Forward
+        - - Middle
+          - Off
+        - - Right
+          - Reverse
   - uid: 1525
     components:
     - type: Transform
